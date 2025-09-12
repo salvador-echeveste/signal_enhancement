@@ -1,0 +1,22 @@
+# EMG Enhancement Python Dependencies
+# Python 3.8+ recommended (64-bit)
+
+numpy>=1.24.3,<1.25       # 1.24.x supports Python 3.8-3.11
+scipy>=1.10.1             # requires Python 3.8+, needs compiled wheels on some platforms
+matplotlib>=3.7.1,<4.0
+
+scikit-learn>=1.3.0,<1.4
+# scikit-optimize is optional (may be problematic on some platforms); include if you need gp_minimize
+scikit-optimize>=0.9.0 ; python_version >= "3.8"
+
+# Optional for data & plotting
+pandas>=2.0.3
+seaborn>=0.12.2
+
+# Helpful small deps (scikit-learn will normally install these)
+joblib>=1.1.1
+threadpoolctl>=2.0.0
+
+# Jupyter / dev (optional)
+jupyter>=1.0.0
+ipython>=8.14.0
