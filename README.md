@@ -28,20 +28,13 @@ EMG-Enhancement-MOBO/
 │   ├── processNoisySignal.m           # Core Hankel-Bayesian processing
 │   ├── processStandardSignal.m        # Baseline comparison method
 │   ├── bayesOptSmoothing.m            # Optimized smoothing stage
-│   ├── havokReconstructionPipeline.m  # HAVOK reconstruction
 │   ├── computeSNR_windowed.m          # SNR calculation
 │   └── computeFidelity.m              # SSIM-based fidelity metric
 ├── python/
-│   └── emg_enhancement_demo.py        # Python implementation example
-├── data/
-│   └── README.md                      # Instructions for obtaining dataset
-├── results/
-│   └── Metrics/                       # Generated metrics will appear here
+│   ├── emg_enhancement_demo.py        # Python implementation example
+    ├── 
 ├── docs/
 │   └── paper.pdf                      # Full methodology paper
-├── sample_data/
-│   └── synthetic_example.mat          # Small synthetic test data
-├── LICENSE
 └── README.md
 </pre>
 
