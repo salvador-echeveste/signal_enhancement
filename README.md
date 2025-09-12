@@ -32,7 +32,9 @@ EMG-Enhancement-MOBO/
 │   └── computeFidelity.m              # SSIM-based fidelity metric
 ├── python/
 │   ├── emg_enhancement_demo.py        # Python implementation example
-    ├── 
+    ├── sample_emg1.txt
+    ├── sample_emg2.txt
+    └── sample_emg3.txt
 ├── docs/
 │   └── paper.pdf                      # Full methodology paper
 └── README.md
