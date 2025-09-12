@@ -20,23 +20,30 @@ This repository implements the methodology described in our paper "EMG Signal En
 - ✅ **Interpretable framework** - each processing stage has clear physical meaning
 
 ## Repository Structure
+
+<pre>
 EMG-Enhancement-MOBO/
 ├── matlab/
-│   ├── main_processing.m           # Main processing pipeline
-│   ├── processNoisySignal.m        # Core Hankel-Bayesian processing
-│   ├── processStandardSignal.m     # Baseline comparison method
-│   ├── bayesOptSmoothing.m         # Optimized smoothing stage
-│   ├── havokReconstructionPipeline.m
-│   ├── computeSNR_windowed.m
-│   └── computeFidelity.m
+│   ├── main_processing.m              # Main processing pipeline
+│   ├── processNoisySignal.m           # Core Hankel-Bayesian processing
+│   ├── processStandardSignal.m        # Baseline comparison method
+│   ├── bayesOptSmoothing.m            # Optimized smoothing stage
+│   ├── havokReconstructionPipeline.m  # HAVOK reconstruction
+│   ├── computeSNR_windowed.m          # SNR calculation
+│   └── computeFidelity.m              # SSIM-based fidelity metric
 ├── python/
-│   └── emg_enhancement_demo.py     # Python implementation example
+│   └── emg_enhancement_demo.py        # Python implementation example
 ├── data/
-│   └── Processed_Data/             # Subject folders (AB01-AB10)
+│   └── README.md                      # Instructions for obtaining dataset
 ├── results/
-│   └── Metrics/                    # Per-subject and per-muscle metrics
-└── docs/
-└── paper.pdf                   # Full paper with methodology details
+│   └── Metrics/                       # Generated metrics will appear here
+├── docs/
+│   └── paper.pdf                      # Full methodology paper
+├── sample_data/
+│   └── synthetic_example.mat          # Small synthetic test data
+├── LICENSE
+└── README.md
+</pre>
 
 ## Requirements
 
